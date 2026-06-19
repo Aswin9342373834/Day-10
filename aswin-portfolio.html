@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>M Aswin Muthaiya — Software Developer & IT Student</title>
+<meta name="description" content="Portfolio of M Aswin Muthaiya, a B.Tech Information Technology student and aspiring software developer building practical web, AI, and cybersecurity projects." />
+<meta name="keywords" content="Aswin Muthaiya, Software Developer, IT Student, Python Developer, Web Developer, Portfolio, Prathyusha Engineering College" />
+<meta name="author" content="M Aswin Muthaiya" />
+<meta property="og:title" content="M Aswin Muthaiya — Software Developer & IT Student" />
+<meta property="og:description" content="B.Tech IT student building practical web, AI, and cybersecurity projects. Explore my work, skills, and journey." />
+<meta property="og:type" content="website" />
+<meta name="theme-color" content="#0B0F14" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        colors: {
+          ink: { 950: '#0B0F14', 900: '#0F151B', 800: '#1C2530', 700: '#2A3642' },
+          mist: { 100: '#E8EDF2', 300: '#B9C4CE', 500: '#7E8C99' },
+          signal: { 400: '#5EEAD4', 500: '#2DD4BF' },
+          amber: { 400: '#FB923C', 500: '#F97316' },
+        },
+        fontFamily: {
+          display: ['Space Grotesk', 'sans-serif'],
+          body: ['Inter', 'sans-serif'],
+          mono: ['JetBrains Mono', 'monospace'],
+        },
+      }
+    }
+  }
+</script>
+
+<style>
+  :root { color-scheme: dark; }
+  html.light { color-scheme: light; }
+  * { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; }
+
+  .bg-base { background-color: #0B0F14; transition: background-color .35s ease, color .35s ease; }
+  html.light .bg-base { background-color: #F7F8FA; }
+
+  .text-primary { color: #E8EDF2; }
+  html.light .text-primary { color: #131A22; }
+
+  .text-muted { color: #7E8C99; }
+  html.light .text-muted { color: #5B6672; }
+
+  .surface { background-color: #131922; border-color: #232E3A; }
+  html.light .surface { background-color: #FFFFFF; border-color: #E4E8EC; }
+
+  .surface-2 { background-color: #0F151B; }
+  html.light .surface-2 { background-color: #EFF2F5; }
+
+  .nav-blur { background-color: rgba(11,15,20,0.72); backdrop-filter: blur(10px); }
+  html.light .nav-blur { background-color: rgba(247,248,250,0.78); }
+
+  ::selection { background: #5EEAD4; color: #0B0F14; }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #2A3642; border-radius: 8px; }
+  html.light ::-webkit-scrollbar-thumb { background: #CBD3DA; }
+
+  /* Caret blink for typing animation */
+  .caret { display:inline-block; width:3px; background:#5EEAD4; margin-left:2px; animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  /* reveal-on-scroll */
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: translateY(0); }
+
+  /* nav active underline */
+  .nav-link { position: relative; color: #7E8C99; transition: color .25s ease; }
+  .nav-link.active { color: #5EEAD4; }
+  .nav-link.active::after {
+    content: ''; position: absolute; left: 0; right: 0; bottom: -6px; height: 2px; background: #5EEAD4; border-radius: 2px;
+  }
+
+  /* skill bar fill */
+  .skill-fill { width: 0%; transition: width 1.1s cubic-bezier(.22,1,.36,1); }
+
+  /* code window dots */
+  .dot { width: 11px; height: 11px; border-radius: 50%; display:inline-block; }
+
+  .grid-overlay {
+    background-image:
+      linear-gradient(rgba(94,234,212,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(94,234,212,0.05) 1px, transparent 1px);
+    background-size: 42px 42px;
+  }
+  html.light .grid-overlay {
+    background-image:
+      linear-gradient(rgba(20,30,40,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(20,30,40,0.05) 1px, transparent 1px);
+    background-size: 42px 42px;
+  }
+
+  .glow { box-shadow: 0 0 0 1px rgba(94,234,212,0.15), 0 18px 50px -20px rgba(94,234,212,0.25); }
+
+  .tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    border: 1px solid #2A3642;
+    color: #B9C4CE;
+    background: rgba(94,234,212,0.04);
+  }
+  html.light .tag { border-color: #E0E4E8; color: #46505A; background: rgba(45,212,191,0.06); }
+
+  .btn-primary {
+    background: linear-gradient(135deg, #5EEAD4, #2DD4BF);
+    color: #0B0F14;
+    font-weight: 600;
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 30px -10px rgba(94,234,212,0.45); }
+
+  .btn-outline {
+    border: 1px solid #2A3642; color: #E8EDF2; transition: border-color .2s ease, background .2s ease;
+  }
+  .btn-outline:hover { border-color: #5EEAD4; background: rgba(94,234,212,0.06); }
+  html.light .btn-outline { border-color: #D8DDE2; }
+
+  .eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    color: #5EEAD4;
+    letter-spacing: 0.04em;
+  }
+
+  .project-card { transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease; }
+  .project-card:hover { transform: translateY(-6px); border-color: rgba(94,234,212,0.4); box-shadow: 0 20px 45px -25px rgba(94,234,212,0.35); }
+
+  .progress-track { background: #1C2530; }
+  html.light .progress-track { background: #E4E8EC; }
+
+  input:focus, textarea:focus { outline: none; }
+
+  .blob {
+    position:absolute; border-radius:50%; filter: blur(90px); opacity:0.25; pointer-events:none;
+  }
+
+  details summary::-webkit-details-marker { display:none; }
+  details[open] .chev { transform: rotate(180deg); }
+  .chev { transition: transform .25s ease; }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+  }
+</style>
+</head>
+
+<body class="bg-base text-primary font-body antialiased">
+
+<!-- ============ NAV ============ -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 nav-blur border-b border-ink-800/60">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+    <a href="#home" class="font-display font-bold text-lg tracking-tight flex items-center gap-2">
+      <span class="text-signal-400">&lt;</span>AM<span class="text-signal-400">/&gt;</span>
+    </a>
+
+    <div class="hidden md:flex items-center gap-8 font-mono text-[13px]">
+      <a href="#home" class="nav-link active" data-nav>home</a>
+      <a href="#about" class="nav-link" data-nav>about</a>
+      <a href="#skills" class="nav-link" data-nav>skills</a>
+      <a href="#projects" class="nav-link" data-nav>projects</a>
+      <a href="#achievements" class="nav-link" data-nav>achievements</a>
+      <a href="#contact" class="nav-link" data-nav>contact</a>
+    </div>
+
+    <div class="flex items-center gap-3">
+      <button id="themeToggle" aria-label="Toggle theme" class="w-9 h-9 rounded-full border border-ink-700/70 flex items-center justify-center hover:border-signal-400/60 transition">
+        <svg id="iconMoon" class="w-4 h-4 text-mist-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        <svg id="iconSun" class="w-4 h-4 text-amber-400 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+      <button id="menuToggle" class="md:hidden w-9 h-9 flex items-center justify-center text-mist-300">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div id="mobileMenu" class="hidden md:hidden border-t border-ink-800/60 surface px-5 py-4 flex flex-col gap-4 font-mono text-sm">
+    <a href="#home" data-nav>home</a>
+    <a href="#about" data-nav>about</a>
+    <a href="#skills" data-nav>skills</a>
+    <a href="#projects" data-nav>projects</a>
+    <a href="#achievements" data-nav>achievements</a>
+    <a href="#contact" data-nav>contact</a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section id="home" class="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden grid-overlay">
+  <div class="blob w-96 h-96 bg-signal-400 -top-20 -left-20"></div>
+  <div class="blob w-96 h-96 bg-amber-400 bottom-0 right-0"></div>
+
+  <div class="max-w-6xl mx-auto px-5 sm:px-8 w-full relative z-10 grid lg:grid-cols-[1.1fr_0.9fr] gap-12 items-center">
+    <div>
+      <p class="eyebrow font-mono text-sm mb-5">$ whoami</p>
+      <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-6xl leading-[1.08] mb-5">
+        M Aswin<br/>Muthaiya
+      </h1>
+
+      <div class="font-mono text-base sm:text-lg text-signal-400 mb-6 h-8 flex items-center">
+        <span id="typedText"></span><span class="caret">&nbsp;</span>
+      </div>
+
+      <p class="text-muted text-base sm:text-lg leading-relaxed max-w-lg mb-8">
+        B.Tech Information Technology student building practical, real-world software —
+        from AI-driven security tools to small apps that solve everyday problems.
+        Always learning, always shipping.
+      </p>
+
+      <div class="flex flex-wrap items-center gap-4 mb-8">
+        <a href="#projects" class="btn-primary px-6 py-3 rounded-lg text-sm">View Projects</a>
+        <a href="#contact" class="btn-outline px-6 py-3 rounded-lg text-sm">Get In Touch</a>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <a href="https://github.com/Aswin9342373834" target="_blank" rel="noopener" aria-label="GitHub" class="w-10 h-10 rounded-lg border border-ink-700/70 flex items-center justify-center hover:border-signal-400/60 hover:text-signal-400 transition">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.9.57.1.78-.25.78-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.58.24 2.75.12 3.04.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.7.42.36.78 1.07.78 2.16v3.2c0 .31.21.65.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/m-aswin-muthaiya" target="_blank" rel="noopener" aria-label="LinkedIn" class="w-10 h-10 rounded-lg border border-ink-700/70 flex items-center justify-center hover:border-signal-400/60 hover:text-signal-400 transition">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.38-1.85 3.62 0 4.29 2.38 4.29 5.48v6.26ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z"/></svg>
+        </a>
+        <a href="mailto:aswinmuthaiya43@gmail.com" aria-label="Email" class="w-10 h-10 rounded-lg border border-ink-700/70 flex items-center justify-center hover:border-signal-400/60 hover:text-signal-400 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- code editor card -->
+    <div class="reveal in surface border rounded-xl overflow-hidden glow">
+      <div class="flex items-center gap-2 px-4 py-3 border-b border-ink-800/70 surface-2">
+        <span class="dot bg-red-400/70"></span><span class="dot bg-amber-400/70"></span><span class="dot bg-signal-400/70"></span>
+        <span class="font-mono text-xs text-muted ml-3">profile.json</span>
+      </div>
+      <div class="p-5 font-mono text-[13px] leading-relaxed overflow-x-auto">
+<pre class="text-mist-300"><span class="text-signal-400">{</span>
+  <span class="text-amber-400">"name"</span>: <span class="text-mist-100">"M Aswin Muthaiya"</span>,
+  <span class="text-amber-400">"role"</span>: <span class="text-mist-100">"B.Tech IT Student"</span>,
+  <span class="text-amber-400">"college"</span>: <span class="text-mist-100">"Prathyusha Engineering College"</span>,
+  <span class="text-amber-400">"location"</span>: <span class="text-mist-100">"Kakkalur, Thiruvallur, IN"</span>,
+  <span class="text-amber-400">"cgpa"</span>: <span class="text-signal-400">8.1</span>,
+  <span class="text-amber-400">"stack"</span>: [<span class="text-mist-100">"Python"</span>, <span class="text-mist-100">"Java"</span>, <span class="text-mist-100">"JS"</span>, <span class="text-mist-100">"SQL"</span>],
+  <span class="text-amber-400">"status"</span>: <span class="text-mist-100">"open_to_internships"</span>,
+  <span class="text-amber-400">"focus"</span>: <span class="text-mist-100">"AI + Web + Security"</span>
+<span class="text-signal-400">}</span></pre>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="absolute bottom-6 left-1/2 -translate-x-1/2 text-muted animate-bounce" aria-label="Scroll down">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+  </a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="py-24 sm:py-28 border-t border-ink-800/50">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8">
+    <p class="eyebrow font-mono text-sm mb-3 reveal">// about</p>
+    <h2 class="font-display font-bold text-3xl sm:text-4xl mb-12 reveal">Who I Am</h2>
+
+    <div class="grid lg:grid-cols-[0.9fr_1.1fr] gap-12">
+      <div class="reveal">
+        <div class="surface border rounded-xl p-6">
+          <div class="flex items-center gap-2 mb-4 font-mono text-xs text-muted">
+            <span class="dot bg-red-400/70" style="width:8px;height:8px"></span>
+            <span class="dot bg-amber-400/70" style="width:8px;height:8px"></span>
+            <span class="dot bg-signal-400/70" style="width:8px;height:8px"></span>
+            <span class="ml-2">education.log</span>
+          </div>
+          <ul class="space-y-4 font-mono text-[13px]">
+            <li>
+              <p class="text-signal-400">B.Tech — Information Technology</p>
+              <p class="text-muted">Prathyusha Engineering College · Exp. 2028</p>
+              <p class="text-mist-300">CGPA: 8.1 / 10</p>
+            </li>
+            <li class="pt-3 border-t border-ink-800/60">
+              <p class="text-signal-400">HSC — Tamil Nadu Board</p>
+              <p class="text-muted">Bharathi Matriculation School</p>
+              <p class="text-mist-300">65.8%</p>
+            </li>
+            <li class="pt-3 border-t border-ink-800/60">
+              <p class="text-signal-400">SSLC — Tamil Nadu Board</p>
+              <p class="text-muted">Calavala Cunnan Chetty's Hindu Matric. HSS</p>
+              <p class="text-mist-300">72.3%</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <p class="text-lg leading-relaxed text-mist-300 mb-6">
+          I'm a B.Tech Information Technology student at Prathyusha Engineering College, currently
+          maintaining an 8.1 CGPA while building hands-on projects that go beyond coursework.
+          I enjoy turning ideas into working software — whether that's a small productivity tool
+          or an AI-powered platform that solves a real problem.
+        </p>
+        <p class="text-lg leading-relaxed text-mist-300 mb-8">
+          My current focus is on web development, Python, and applied AI, and I'm actively
+          looking for an internship where I can apply what I've learned, work alongside experienced
+          developers, and keep growing as an engineer.
+        </p>
+
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="surface border rounded-lg p-4">
+            <p class="font-mono text-xs text-muted mb-1">location</p>
+            <p class="font-medium">Kakkalur, Thiruvallur, India</p>
+          </div>
+          <div class="surface border rounded-lg p-4">
+            <p class="font-mono text-xs text-muted mb-1">looking for</p>
+            <p class="font-medium">Software / Web Dev Internships</p>
+          </div>
+          <div class="surface border rounded-lg p-4">
+            <p class="font-mono text-xs text-muted mb-1">languages</p>
+            <p class="font-medium">Tamil, English</p>
+          </div>
+          <div class="surface border rounded-lg p-4">
+            <p class="font-mono text-xs text-muted mb-1">email</p>
+            <p class="font-medium text-sm break-all">aswinmuthaiya43@gmail.com</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="py-24 sm:py-28 surface-2 border-t border-ink-800/50">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8">
+    <p class="eyebrow font-mono text-sm mb-3 reveal">$ skills --list</p>
+    <h2 class="font-display font-bold text-3xl sm:text-4xl mb-12 reveal">What I Work With</h2>
+
+    <div class="grid lg:grid-cols-2 gap-12">
+      <!-- Technical bars -->
+      <div class="reveal">
+        <h3 class="font-display font-semibold text-lg mb-6 text-signal-400">Technical Proficiency</h3>
+        <div class="space-y-5" id="skillBars">
+          <div data-level="80">
+            <div class="flex justify-between font-mono text-xs mb-2"><span>Python</span><span class="text-muted">80%</span></div>
+            <div class="h-2 rounded-full progress-track overflow-hidden"><div class="skill-fill h-full rounded-full bg-gradient-to-r from-signal-400 to-signal-500"></div></div>
+          </div>
+          <div data-level="75">
+            <div class="flex justify-between font-mono text-xs mb-2"><span>Java</span><span class="text-muted">75%</span></div>
+            <div class="h-2 rounded-full progress-track overflow-hidden"><div class="skill-fill h-full rounded-full bg-gradient-to-r from-signal-400 to-signal-500"></div></div>
+          </div>
+          <div data-level="70">
+            <div class="flex justify-between font-mono text-xs mb-2"><span>C</span><span class="text-muted">70%</span></div>
+            <div class="h-2 rounded-full progress-track overflow-hidden"><div class="skill-fill h-full rounded-full bg-gradient-to-r from-signal-400 to-signal-500"></div></div>
+          </div>
+          <div data-level="78">
+            <div class="flex justify-between font-mono text-xs mb-2"><span>JavaScript</span><span class="text-muted">78%</span></div>
+            <div class="h-2 rounded-full progress-track overflow-hidden"><div class="skill-fill h-full rounded-full bg-gradient-to-r from-amber-400 to-amber-500"></div></div>
+          </div>
+          <div data-level="82">
+            <div class="flex justify-between font-mono text-xs mb-2"><span>HTML / CSS</span><span class="text-muted">82%</span></div>
+            <div class="h-2 rounded-full progress-track overflow-hidden"><div class="skill-fill h-full rounded-full bg-gradient-to-r from-amber-400 to-amber-500"></div></div>
+          </div>
+          <div data-level="65">
+            <div class="flex justify-between font-mono text-xs mb-2"><span>MySQL</span><span class="text-muted">65%</span></div>
+            <div class="h-2 rounded-full progress-track overflow-hidden"><div class="skill-fill h-full rounded-full bg-gradient-to-r from-signal-400 to-signal-500"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tools + soft skills -->
+      <div class="space-y-10">
+        <div class="reveal">
+          <h3 class="font-display font-semibold text-lg mb-5 text-amber-400">Tools & Platforms</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="tag">VS Code</span>
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">MS Office</span>
+            <span class="tag">MySQL Workbench</span>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <h3 class="font-display font-semibold text-lg mb-5 text-amber-400">Soft Skills</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="tag">Problem Solving</span>
+            <span class="tag">Teamwork</span>
+            <span class="tag">Communication</span>
+            <span class="tag">Time Management</span>
+            <span class="tag">Quick Learning</span>
+          </div>
+        </div>
+
+        <div class="reveal surface border rounded-xl p-5">
+          <p class="font-mono text-xs text-muted mb-2">// note</p>
+          <p class="text-sm text-mist-300 leading-relaxed">
+            Skill bars reflect current confidence, not a ceiling — I'm actively building projects
+            every month to push each of these further.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="py-24 sm:py-28 border-t border-ink-800/50">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8">
+    <p class="eyebrow font-mono text-sm mb-3 reveal">// projects</p>
+    <h2 class="font-display font-bold text-3xl sm:text-4xl mb-12 reveal">Things I've Built</h2>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <div class="reveal project-card surface border rounded-xl p-6 flex flex-col">
+        <div class="flex items-center justify-between mb-4">
+          <div class="w-10 h-10 rounded-lg bg-signal-400/10 flex items-center justify-center text-signal-400">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 9h8M8 13h6m-9 7h11a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v14l4-2z"/></svg>
+          </div>
+          <span class="font-mono text-xs text-muted">01</span>
+        </div>
+        <h3 class="font-display font-semibold text-lg mb-2">Random Quote Generator</h3>
+        <p class="text-sm text-muted leading-relaxed mb-5 flex-1">
+          A clean, minimal app that displays a fresh quote — with author — every time you open it
+          or hit "New Quote," built for a distraction-free reading experience.
+        </p>
+        <div class="flex flex-wrap gap-2 mb-5">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+        </div>
+        <a href="https://github.com/Aswin9342373834" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-medium text-signal-400 hover:gap-3 transition-all mt-auto">
+          View on GitHub
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </a>
+      </div>
+
+      <div class="reveal project-card surface border rounded-xl p-6 flex flex-col">
+        <div class="flex items-center justify-between mb-4">
+          <div class="w-10 h-10 rounded-lg bg-amber-400/10 flex items-center justify-center text-amber-400">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <span class="font-mono text-xs text-muted">02</span>
+        </div>
+        <h3 class="font-display font-semibold text-lg mb-2">Smart Student Shield</h3>
+        <p class="text-sm text-muted leading-relaxed mb-5 flex-1">
+          An AI-powered phishing and scam detection platform built specifically for students,
+          with secure authentication, explainable AI detection, and a privacy-first design.
+        </p>
+        <div class="flex flex-wrap gap-2 mb-5">
+          <span class="tag">Python</span><span class="tag">AI / ML</span><span class="tag">Security</span>
+        </div>
+        <a href="https://github.com/Aswin9342373834" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-medium text-amber-400 hover:gap-3 transition-all mt-auto">
+          View on GitHub
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </a>
+      </div>
+
+      <div class="reveal project-card surface border rounded-xl p-6 flex flex-col">
+        <div class="flex items-center justify-between mb-4">
+          <div class="w-10 h-10 rounded-lg bg-signal-400/10 flex items-center justify-center text-signal-400">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4h16v16H4V4zm0 4h16M9 4v16"/></svg>
+          </div>
+          <span class="font-mono text-xs text-muted">03</span>
+        </div>
+        <h3 class="font-display font-semibold text-lg mb-2">Flashcard Quiz App</h3>
+        <p class="text-sm text-muted leading-relaxed mb-5 flex-1">
+          An interactive flashcard tool with flip-to-reveal answers, full card management
+          (add, edit, delete), and a simple UI built for effortless studying.
+        </p>
+        <div class="flex flex-wrap gap-2 mb-5">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+        </div>
+        <a href="https://github.com/Aswin9342373834" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-medium text-signal-400 hover:gap-3 transition-all mt-auto">
+          View on GitHub
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section id="achievements" class="py-24 sm:py-28 surface-2 border-t border-ink-800/50">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8">
+    <p class="eyebrow font-mono text-sm mb-3 reveal">// achievements</p>
+    <h2 class="font-display font-bold text-3xl sm:text-4xl mb-12 reveal">Certifications & Milestones</h2>
+
+    <div class="grid lg:grid-cols-2 gap-12">
+      <div class="reveal">
+        <h3 class="font-display font-semibold text-lg mb-6 text-signal-400">Certifications</h3>
+        <div class="space-y-4">
+          <div class="surface border rounded-lg p-4 flex items-start gap-4">
+            <div class="w-9 h-9 rounded-lg bg-signal-400/10 flex items-center justify-center text-signal-400 shrink-0 mt-0.5">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div>
+              <p class="font-medium">Python Programming</p>
+              <p class="text-sm text-muted">NIIT · 2024</p>
+            </div>
+          </div>
+          <div class="surface border rounded-lg p-4 flex items-start gap-4">
+            <div class="w-9 h-9 rounded-lg bg-signal-400/10 flex items-center justify-center text-signal-400 shrink-0 mt-0.5">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div>
+              <p class="font-medium">Data Science for Python</p>
+              <p class="text-sm text-muted">NPTEL (SWAYAM) · 2025</p>
+            </div>
+          </div>
+          <div class="surface border rounded-lg p-4 flex items-start gap-4">
+            <div class="w-9 h-9 rounded-lg bg-signal-400/10 flex items-center justify-center text-signal-400 shrink-0 mt-0.5">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div>
+              <p class="font-medium">Internet of Things (IoT)</p>
+              <p class="text-sm text-muted">NPTEL (SWAYAM) · 2026</p>
+            </div>
+          </div>
+          <div class="surface border rounded-lg p-4 flex items-start gap-4">
+            <div class="w-9 h-9 rounded-lg bg-signal-400/10 flex items-center justify-center text-signal-400 shrink-0 mt-0.5">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div>
+              <p class="font-medium">Typewriting English — Higher</p>
+              <p class="text-sm text-muted">Govt. Technical Examinations, Tamil Nadu</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <h3 class="font-display font-semibold text-lg mb-6 text-amber-400">Achievements</h3>
+        <ul class="space-y-4">
+          <li class="surface border rounded-lg p-4 flex items-start gap-3">
+            <span class="text-amber-400 mt-0.5">▸</span>
+            <span class="text-sm text-mist-300">Participated in hackathons and coding challenges</span>
+          </li>
+          <li class="surface border rounded-lg p-4 flex items-start gap-3">
+            <span class="text-amber-400 mt-0.5">▸</span>
+            <span class="text-sm text-mist-300">Maintained consistent academic performance throughout the course (CGPA 8.1)</span>
+          </li>
+          <li class="surface border rounded-lg p-4 flex items-start gap-3">
+            <span class="text-amber-400 mt-0.5">▸</span>
+            <span class="text-sm text-mist-300">Actively learns and practices new technologies through self-study and project development</span>
+          </li>
+          <li class="surface border rounded-lg p-4 flex items-start gap-3">
+            <span class="text-amber-400 mt-0.5">▸</span>
+            <span class="text-sm text-mist-300">Continuously improving programming and problem-solving skills through practice</span>
+          </li>
+          <li class="surface border rounded-lg p-4 flex items-start gap-3">
+            <span class="text-amber-400 mt-0.5">▸</span>
+            <span class="text-sm text-mist-300">Participated in workshops, webinars, and technical learning programs</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="py-24 sm:py-28 border-t border-ink-800/50">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8">
+    <p class="eyebrow font-mono text-sm mb-3 reveal">// contact</p>
+    <h2 class="font-display font-bold text-3xl sm:text-4xl mb-4 reveal">Let's Build Something</h2>
+    <p class="text-muted max-w-xl mb-12 reveal">
+      Open to internship opportunities, collaborations, or just a chat about code.
+      Reach out — I usually reply within a day.
+    </p>
+
+    <div class="grid lg:grid-cols-[1fr_1.2fr] gap-10">
+      <div class="reveal space-y-4">
+        <a href="mailto:aswinmuthaiya43@gmail.com" class="surface border rounded-xl p-5 flex items-center gap-4 hover:border-signal-400/50 transition group">
+          <div class="w-11 h-11 rounded-lg bg-signal-400/10 flex items-center justify-center text-signal-400 shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </div>
+          <div class="min-w-0">
+            <p class="font-mono text-xs text-muted">email</p>
+            <p class="font-medium text-sm break-all group-hover:text-signal-400 transition">aswinmuthaiya43@gmail.com</p>
+          </div>
+        </a>
+        <a href="tel:+919342373834" class="surface border rounded-xl p-5 flex items-center gap-4 hover:border-signal-400/50 transition group">
+          <div class="w-11 h-11 rounded-lg bg-signal-400/10 flex items-center justify-center text-signal-400 shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.97.76l1.1 4.39a1 1 0 01-.27.95L7.5 10.7a13 13 0 005.8 5.8l1.6-1.58a1 1 0 01.95-.27l4.39 1.1a1 1 0 01.76.97V19a2 2 0 01-2 2h-1C9.16 21 3 14.84 3 7V6Z"/></svg>
+          </div>
+          <div>
+            <p class="font-mono text-xs text-muted">phone</p>
+            <p class="font-medium text-sm group-hover:text-signal-400 transition">+91 93423 73834</p>
+          </div>
+        </a>
+        <a href="https://linkedin.com/in/m-aswin-muthaiya" target="_blank" rel="noopener" class="surface border rounded-xl p-5 flex items-center gap-4 hover:border-signal-400/50 transition group">
+          <div class="w-11 h-11 rounded-lg bg-signal-400/10 flex items-center justify-center text-signal-400 shrink-0">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.38-1.85 3.62 0 4.29 2.38 4.29 5.48v6.26ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z"/></svg>
+          </div>
+          <div>
+            <p class="font-mono text-xs text-muted">linkedin</p>
+            <p class="font-medium text-sm group-hover:text-signal-400 transition">m-aswin-muthaiya</p>
+          </div>
+        </a>
+        <a href="https://github.com/Aswin9342373834" target="_blank" rel="noopener" class="surface border rounded-xl p-5 flex items-center gap-4 hover:border-signal-400/50 transition group">
+          <div class="w-11 h-11 rounded-lg bg-signal-400/10 flex items-center justify-center text-signal-400 shrink-0">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.9.57.1.78-.25.78-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.58.24 2.75.12 3.04.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.7.42.36.78 1.07.78 2.16v3.2c0 .31.21.65.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </div>
+          <div>
+            <p class="font-mono text-xs text-muted">github</p>
+            <p class="font-medium text-sm group-hover:text-signal-400 transition">Aswin9342373834</p>
+          </div>
+        </a>
+      </div>
+
+      <form id="contactForm" class="reveal surface border rounded-xl p-6 sm:p-8 space-y-5">
+        <div>
+          <label class="font-mono text-xs text-muted block mb-2" for="name">name</label>
+          <input id="name" name="name" type="text" required placeholder="Your name"
+            class="w-full bg-transparent border border-ink-700/70 rounded-lg px-4 py-3 text-sm focus:border-signal-400 transition" />
+        </div>
+        <div>
+          <label class="font-mono text-xs text-muted block mb-2" for="email">email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com"
+            class="w-full bg-transparent border border-ink-700/70 rounded-lg px-4 py-3 text-sm focus:border-signal-400 transition" />
+        </div>
+        <div>
+          <label class="font-mono text-xs text-muted block mb-2" for="message">message</label>
+          <textarea id="message" name="message" rows="4" required placeholder="Let's talk about..."
+            class="w-full bg-transparent border border-ink-700/70 rounded-lg px-4 py-3 text-sm focus:border-signal-400 transition resize-none"></textarea>
+        </div>
+        <button type="submit" class="btn-primary w-full py-3 rounded-lg text-sm">Send Message</button>
+        <p id="formStatus" class="text-sm text-signal-400 hidden">Thanks! Your message has been noted — I'll get back to you at the email you provided.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="border-t border-ink-800/50 py-8">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-muted">
+    <p class="font-mono">© <span id="year"></span> M Aswin Muthaiya — built with HTML, Tailwind & curiosity.</p>
+    <p class="font-mono text-xs">// status: open_to_internships</p>
+  </div>
+</footer>
+
+<script>
+  // Theme toggle
+  const root = document.documentElement;
+  const themeToggle = document.getElementById('themeToggle');
+  const iconMoon = document.getElementById('iconMoon');
+  const iconSun = document.getElementById('iconSun');
+
+  function setTheme(light) {
+    root.classList.toggle('light', light);
+    iconMoon.classList.toggle('hidden', light);
+    iconSun.classList.toggle('hidden', !light);
+  }
+  const savedTheme = (() => { try { return localStorage.getItem('portfolio-theme'); } catch(e) { return null; } })();
+  setTheme(savedTheme === 'light');
+
+  themeToggle.addEventListener('click', () => {
+    const isLight = !root.classList.contains('light');
+    setTheme(isLight);
+    try { localStorage.setItem('portfolio-theme', isLight ? 'light' : 'dark'); } catch(e) {}
+  });
+
+  // Mobile menu
+  const menuToggle = document.getElementById('menuToggle');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuToggle.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+  document.querySelectorAll('#mobileMenu a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+  // Typing animation
+  const phrases = [
+    'B.Tech IT Student',
+    'Aspiring Software Developer',
+    'Python & Web Enthusiast',
+    'Building Real Projects'
+  ];
+  const typedEl = document.getElementById('typedText');
+  let pIdx = 0, cIdx = 0, deleting = false;
+
+  function tick() {
+    const phrase = phrases[pIdx];
+    if (!deleting) {
+      cIdx++;
+      typedEl.textContent = phrase.slice(0, cIdx);
+      if (cIdx === phrase.length) { deleting = true; setTimeout(tick, 1500); return; }
+      setTimeout(tick, 65);
+    } else {
+      cIdx--;
+      typedEl.textContent = phrase.slice(0, cIdx);
+      if (cIdx === 0) { deleting = false; pIdx = (pIdx + 1) % phrases.length; setTimeout(tick, 300); return; }
+      setTimeout(tick, 35);
+    }
+  }
+  tick();
+
+  // Reveal on scroll
+  const revealEls = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('in'); });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => revealObserver.observe(el));
+
+  // Skill bars fill on view
+  const skillBars = document.querySelectorAll('#skillBars [data-level]');
+  const skillObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const fill = entry.target.querySelector('.skill-fill');
+        fill.style.width = entry.target.dataset.level + '%';
+        skillObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+  skillBars.forEach(el => skillObserver.observe(el));
+
+  // Active nav highlighting
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('[data-nav]');
+  const navObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(l => l.classList.remove('active'));
+        document.querySelectorAll(`[data-nav][href="#${entry.target.id}"]`).forEach(l => l.classList.add('active'));
+      }
+    });
+  }, { rootMargin: '-40% 0px -50% 0px' });
+  sections.forEach(s => navObserver.observe(s));
+
+  // Navbar shadow on scroll
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('shadow-lg', window.scrollY > 10);
+  });
+
+  // Contact form (front-end only demo)
+  document.getElementById('contactForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    document.getElementById('formStatus').classList.remove('hidden');
+    e.target.reset();
+    setTimeout(() => document.getElementById('formStatus').classList.add('hidden'), 5000);
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
